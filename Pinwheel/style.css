@@ -1,0 +1,210 @@
+/* ---------- Colors (light theme) ---------- */
+body {
+  --background: #fffaf5;
+  --card: #ffffff;
+  --text: #1c1c1c;
+  --soft: #efe9e2;
+  --red: #e60023;
+
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+/* ---------- Colors (dark theme) ---------- */
+body.dark {
+  --background: #141414;
+  --card: #222222;
+  --text: #f3f3f3;
+  --soft: #333333;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background: var(--card);
+  position: sticky;
+  top: 0;
+  flex-wrap: wrap;
+}
+
+.logo {
+  margin: 0;
+  font-size: 24px;
+  color: var(--red);
+}
+
+.search {
+  flex: 1;
+  min-width: 140px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 30px;
+  background: var(--soft);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.nav-button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 30px;
+  background: var(--soft);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-button.red {
+  background: var(--red);
+  color: white;
+}
+
+/* ---------- Category buttons ---------- */
+.categories {
+  display: flex;
+  gap: 10px;
+  padding: 10px 24px 14px;
+  background: var(--card);
+  position: sticky;
+  top: 68px;
+  overflow-x: auto;
+}
+
+.category {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  background: var(--soft);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.category.active {
+  background: var(--text);
+  color: var(--background);
+}
+
+/* ---------- Create pin form ---------- */
+.create-form {
+  max-width: 380px;
+  margin: 24px auto;
+  padding: 22px;
+  background: var(--card);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.create-form.hidden {
+  display: none;
+}
+
+.create-form h2 {
+  margin: 0;
+}
+
+.create-form input[type="text"],
+.create-form select {
+  padding: 12px;
+  border: 2px solid var(--soft);
+  border-radius: 12px;
+  background: var(--background);
+  color: var(--text);
+  font-size: 15px;
+}
+
+.preview {
+  width: 100%;
+  border-radius: 14px;
+}
+
+.error {
+  margin: 0;
+  color: var(--red);
+  font-size: 14px;
+}
+
+/* ---------- Pin grid (Pinterest-style columns) ---------- */
+.pin-grid {
+  column-count: 4;
+  column-gap: 16px;
+  padding: 24px;
+}
+
+.pin {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  background: var(--card);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.pin img {
+  width: 100%;
+  display: block;
+}
+
+.pin-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+.pin-info h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.pin-info small {
+  color: var(--red);
+  font-weight: bold;
+}
+
+.save-button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+  background: var(--red);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.save-button.saved {
+  background: var(--text);
+  color: var(--background);
+}
+
+.empty {
+  text-align: center;
+  padding: 40px;
+}
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 900px) {
+  .pin-grid {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 600px) {
+  .pin-grid {
+    column-count: 2;
+    padding: 12px;
+  }
+}

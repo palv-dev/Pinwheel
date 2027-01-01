@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinwheel - My Pinterest Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1 class="logo">pinwheel</h1>
+    <input type="text" id="searchInput" class="search" placeholder="Search for ideas">
+    <button id="searchButton" class="nav-button">Search</button>
+    <span class="saved">Saved: <b id="savedCount">0</b></span>
+    <button id="themeButton" class="nav-button">Dark</button>
+  </nav>
+
+  <!-- CATEGORY BUTTONS -->
+  <div class="categories">
+    <button class="category active">All</button>
+    <button class="category">Travel</button>
+    <button class="category">Food</button>
+    <button class="category">Study</button>
+    <button class="category">Tea</button>
+    <button class="category">Cars</button>
+  </div>
+
+  <!-- PIN FEED (cards are added by script.js) -->
+  <main id="pinGrid" class="pin-grid"></main>
+  <p id="emptyText" class="empty hidden">No pins found. Try another word.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
